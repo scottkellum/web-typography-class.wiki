@@ -10,3 +10,5 @@
 [Week 8](Week8)<br />
 [Week 9](Week9)<br />
 [Week 10](Week10)
+
+[Resources](Resources)
