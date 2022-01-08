@@ -13,3 +13,5 @@
 
 - Walk through this GitHub Repo
 - Talk about exercise for next class
+
+## [Week 2](Week-2)
