@@ -14,3 +14,5 @@
 # [Exercise 2](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-2), hierarchy
 
 - Create structure and hierarchy for this article
+
+## [Week 3]
