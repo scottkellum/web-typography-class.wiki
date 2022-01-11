@@ -12,6 +12,6 @@
 ## For next class
 
 - Walk through this GitHub Repo
-- Walk through exercise 1
+- Walk through [exercise 1](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-1)
 
 ## [Week 2](Week-2)
