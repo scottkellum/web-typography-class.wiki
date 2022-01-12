@@ -32,6 +32,8 @@
   - [Fontstand](https://fontstand.com/)
   - [Google Fonts](https://fonts.google.com/)
 
+Continue working on Exercise 3 by adding variable fonts
+
 # [Exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3), Working with variable fonts
 
 ## [Week 6](Week-6)
