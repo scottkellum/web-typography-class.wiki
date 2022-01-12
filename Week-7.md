@@ -1,0 +1,3 @@
+- This week we are going to discuss final projects and plans for them
+- Take any questions regarding the UI class
+- Text effects
