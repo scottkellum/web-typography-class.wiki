@@ -30,7 +30,7 @@
   - [V-fonts](https://v-fonts.com/)
   - [Fontstand](https://fontstand.com/)
 
-# [Exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3), font palette
+# [Exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3), Selecting fonts
 
 
 
