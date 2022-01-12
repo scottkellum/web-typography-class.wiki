@@ -1,4 +1,9 @@
+# Review
 
+- At the beginning of class, review changes and questions around re-doing [exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3).
+- Discuss fonts used
+- Discuss sources where you found fonts
+- Discuss what worked and didn’t work with fonts
 
 # Variable fonts
 
@@ -25,7 +30,8 @@
   - [Future Fonts](https://www.futurefonts.xyz/)
   - [V-fonts](https://v-fonts.com/)
   - [Fontstand](https://fontstand.com/)
+  - [Google Fonts](https://fonts.google.com/)
 
-# [Exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3), Selecting fonts
+# [Exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3), Working with variable fonts
 
-## [Week 4](Week-4)
+## [Week 6](Week-6)
