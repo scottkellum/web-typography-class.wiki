@@ -1,9 +1,7 @@
 # Review
 
-- At the beginning of class, review [exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3).
-- Discuss fonts used
-- Discuss sources where you found fonts
-- Discuss what worked and didn’t work with fonts
+- At the beginning of class, review updates to [exercise 2](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-2).
+- Discuss challenges with responsive typography.
 
 # Selecting fonts
 
