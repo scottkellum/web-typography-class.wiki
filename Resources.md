@@ -10,7 +10,12 @@ This is a living section of references that will grow and change over the durati
 
 - [More Meaningful Typography](https://alistapart.com/article/more-meaningful-typography/) by Tim Brown
 - [Logical Properties](https://css-tricks.com/css-logical-properties-and-values/) by Ollie Williams
+- [Typetura app](https://app.typetura.com/)
+- [Modularscale.com](https://www.modularscale.com/)
+- [Utopia.fyi](https://utopia.fyi/type/calculator)
 
 # Reference
 
 - [Variable Fonts](https://v-fonts.com/)
+- [@font-face syntax](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face)
+- [Typetura documentation](https://docs.typetura.com/)
