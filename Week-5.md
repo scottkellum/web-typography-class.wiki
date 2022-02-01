@@ -9,20 +9,12 @@
 
 - Discuss approaches to selecting fonts
 - Focusing on utility to narrow constraints
-  - Utility
+  - Axis utility
     - Optical sizing range
     - Compression/expansion range
     - Weight range
-    - Spacing
-    - Language support
-    - Variable font axis
-    - Quality
-    - Budget
-  - Aesthetic
-    - Professional/casual
+    - Animation
     - Character
-    - Trendy/classic/dated
-    - Mass appeal/audience specific
 - Organize fonts like music
 - Build relationships with foundries
 - Where to find variable fonts
