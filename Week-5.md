@@ -1,6 +1,6 @@
 # Review
 
-- At the beginning of class, review changes and questions around re-doing [exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3).
+- At the beginning of class, review changes and questions around [exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3).
 - Discuss fonts used
 - Discuss sources where you found fonts
 - Discuss what worked and didn’t work with fonts
@@ -25,11 +25,9 @@
     - Mass appeal/audience specific
 - Organize fonts like music
 - Build relationships with foundries
-- Where to buy fonts
-  - [Type Foundry Directory](https://typefoundry.directory/)
-  - [Future Fonts](https://www.futurefonts.xyz/)
+- Where to find variable fonts
   - [V-fonts](https://v-fonts.com/)
-  - [Fontstand](https://fontstand.com/)
+  - [Future Fonts](https://www.futurefonts.xyz/)
   - [Google Fonts](https://fonts.google.com/)
 
 Continue working on Exercise 3 by adding variable fonts
