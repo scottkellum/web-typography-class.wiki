@@ -1,12 +1,16 @@
 ## Welcome and introduction to the class
 
-- Primer on responsive typography
-- Overview of the exercises and takeaways from the class
 - Get to know one another, who you are, where you’re located, and why you signed up for this class
+- Overview of the exercises and takeaways from the class
+- Primer on web typography
+
+## Reference material this week
+
+- [Facing Our Fears: Teaching Type on the Web](https://www.alphabettes.org/facing-our-fears/)
+- [The Web’s Grain](https://frankchimero.com/blog/2015/the-webs-grain/)
 
 ## Continuing discussion
 
-- Introduction to reference material
 - Discussion of what successful / unsuccessful typography looks like on the web
 
 ## For next class
