@@ -1,3 +1,5 @@
 - This week we are going to discuss final projects and plans for them
 - Take any questions regarding the UI class
 - Text effects
+  - [Basic text effect approaches](https://codepen.io/scottkellum/pen/poWWMeO)
+  - [Advanced effect example](https://codepen.io/scottkellum/pen/zYdbWMg)
