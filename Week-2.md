@@ -9,7 +9,7 @@
 - What is typographic hierarchy?
 - How and why do we create it?
 - Answer questions in the order people have them
-- Go over air fryer example
+- [In-class demo](https://codepen.io/scottkellum/pen/JjrmgLY/7bcc48d2de5e00a4ea7d51cc6e961771)
 
 # [Exercise 2](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-2), hierarchy
 
