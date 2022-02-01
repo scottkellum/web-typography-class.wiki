@@ -15,8 +15,6 @@
     - Weight range
     - Animation
     - Character
-- Organize fonts like music
-- Build relationships with foundries
 - Where to find variable fonts
   - [V-fonts](https://v-fonts.com/)
   - [Future Fonts](https://www.futurefonts.xyz/)
