@@ -28,6 +28,11 @@
   - [Future Fonts](https://www.futurefonts.xyz/)
   - [V-fonts](https://v-fonts.com/)
   - [Fontstand](https://fontstand.com/)
+- Subscription services
+  - [Adobe Fonts](https://fonts.adobe.com/)
+- Free font sources
+  - [Google Fonts](https://fonts.google.com/)
+  - [Fontshare](https://www.fontshare.com/)
 
 # [Exercise 3](https://github.com/scottkellum/web-typography-class/tree/main/Exercise-3), Selecting fonts
 
